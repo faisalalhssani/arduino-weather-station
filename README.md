@@ -1,4 +1,4 @@
-# P1: Arduino Weather Station
+# Arduino Weather Station
 
 [العربية](README.ar.md)
 
